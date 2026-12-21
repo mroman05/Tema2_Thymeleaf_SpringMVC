@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html xmlns:th="http://www.thymeleaf.org">
+
+<head>
+	<meta charset="UTF-8">
+	<title>Lista de Usuarios</title>
+</head>
+
+<body>
+
+	<p th:text="'La fecha es: ' + ${fecha}"></p>
+	<div th:each="u : ${usuarios}">
+		<p>
+			<span th:text="${u.nombre}"></span> 
+			<span th:text="${u.apellido}"></span> - 
+			<span th:text="${u.email}"></span> - 
+			<span th:if="${u.sexo}" th:text="'Hombre'"></span> 
+			<span th:unless="${u.sexo}" th:text="'Mujer'"></span>
+		</p>
+	</div>
+
+</body>
+
+</html>

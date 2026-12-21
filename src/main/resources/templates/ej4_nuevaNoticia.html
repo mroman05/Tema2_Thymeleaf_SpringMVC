@@ -1,0 +1,23 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Nuevo anuncio</title>
+</head>
+
+<body>
+
+	<h1>New announcement</h1>
+
+	<form action="/stored" method="post">
+		Name: <input type="text" name="nombre" th:value="${nombre}" required><br>
+		Subject: <input type="text" name="asunto" required><br>
+		Comment: <textarea name="descripcion" required></textarea><br>
+		<input type="submit" value="Enviar">
+	</form>
+
+</body>
+
+</html>

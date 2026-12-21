@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Anuncio</title>
+</head>
+
+<body>
+	<h1>Announcement</h1>
+
+	<p th:text="${anuncio.nombre}"></p>
+	<p th:text="${anuncio.asunto}"></p>
+	<p th:text="${anuncio.descripcion}"></p>
+
+	<form action="/eliminar" method="post">
+		<input type="hidden" th:value="${numAnnouncement}" name="numAnnouncement">
+		<input type="submit" value="Eliminar anuncio">
+	</form><br>
+
+	<a th:href="@{/}">Back to home</a>
+</body>
+
+</html>

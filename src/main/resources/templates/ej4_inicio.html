@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>Página principal</title>
+</head>
+
+<body>
+
+	<h1>Notice board</h1>
+
+	<h2 th:if="${welcome}">Welcome!</h2>
+
+	<div th:each="anuncio, iterStat : ${anuncios}">
+		<a th:href="@{/noticia(numAnnouncement=${iterStat.index})}"
+			th:text="${anuncio.nombre} + ' - ' + ${anuncio.asunto}"></a>
+	</div>
+
+	<br>
+
+	<a th:href="@{/nueva-noticia}">New announcement</a>
+
+</body>
+
+</html>
